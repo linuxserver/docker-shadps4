@@ -109,4 +109,5 @@ init_diagram: |
   "shadps4:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "25.02.26:", desc: "Initial Version."}
